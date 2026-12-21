@@ -48,3 +48,6 @@
 - **2026-12-20 시뮬 동결 정합성 회귀 0 (D+50)** — 6dof 3/3 · camera 3/3, pick_place 레거시 fail 비회귀(0.323m), collector 격리 스모크 5ep(시도 5/6, 11-17~12-19와 일치). 실행시간 1.00~1.13배(12-19 대비), render 14.38~19.11ms(23:00 측정, 바닥값 14ms대 복귀·간헐 스파이크). RS232 0.600 보존.
   → 12월 보고서 [2.X] 시뮬 안정성 / 시연 재현성 섹션.
   근거: `agent/research-log/2026-12-20.md`, `research/simulation/2026-12-20_post-demo-freeze-hold.md`
+- **2026-12-21 시뮬 동결 정합성 회귀 0 (D+51)** — 6dof 3/3 · camera 3/3, pick_place 레거시 fail 비회귀(0.323m), collector 격리 스모크 5ep(시도 5/6, 11-17~12-20과 일치). 실행시간 0.88~0.97배(12-20 대비), render 중앙값 14.24~14.38ms(23:00 측정, 12세트 전부 상한 안). RS232 0.600 보존.
+  → 12월 보고서 [2.X] 시뮬 안정성 / 시연 재현성 섹션.
+  근거: `agent/research-log/2026-12-21.md`, `research/simulation/2026-12-21_post-demo-freeze-hold.md`
